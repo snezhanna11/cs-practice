@@ -1,3 +1,5 @@
+"""NumPy matrices, tensors, and linear algebra helpers."""
+
 import numpy as np
 
 
