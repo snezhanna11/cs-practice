@@ -1,3 +1,5 @@
+"""NumPy vectors, slices, masks, and vectorized operations."""
+
 import numpy as np
 
 
